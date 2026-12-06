@@ -7,4 +7,4 @@ else:
 
 count = 0
 while count < 10:
-    print("i love pawan")
+    print("i love dictatorship")

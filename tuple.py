@@ -10,8 +10,7 @@ if 4 in tup:
 else:
     print("no")
 tup2 = tup[1:4]
-print(tup2)
- 
+print(tup2) 
 print(tup[1:8:2])
 tup = [i*i for i in range(5)]
 print(tup)
